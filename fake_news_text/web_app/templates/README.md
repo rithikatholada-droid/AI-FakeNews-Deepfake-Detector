@@ -1,26 +1,51 @@
 # AI Fake News & Deepfake Detector
 
-This project detects fake news and deepfake images using Artificial Intelligence.
+AI based web application for detecting Fake News and Deepfake Images.
 
 ## Features
 
 - Fake News Detection
 - Deepfake Image Detection
-- Machine Learning Model
-- CNN Deep Learning Model
-- Flask Web Application
+- Confidence Score
+- Flask Web Interface
 
-## Technologies
 
-Python  
-Flask  
-TensorFlow  
-Machine Learning  
-HTML  
-CSS
+## Technologies Used
 
-## Run Project
+- Python
+- Flask
+- Machine Learning
+- Deep Learning
+- TensorFlow
+- Scikit-learn
+- HTML
+- CSS
+
+
+## Models
+
+Fake News:
+- TF-IDF
+- Logistic Regression
+
+Deepfake Image:
+- CNN Model
+
+
+## How to Run
+
+Install libraries:
 
 pip install -r requirements.txt
 
+
+Run:
+
 python fake_news_text/web_app/app.py
+
+
+Open:
+
+http://127.0.0.1:5000/
+
+

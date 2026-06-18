@@ -1,0 +1,9 @@
+flask
+tensorflow
+keras
+numpy
+pandas
+scikit-learn
+pillow
+gunicorn
+h5py

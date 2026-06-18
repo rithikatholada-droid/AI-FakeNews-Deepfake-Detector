@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>
+AI Detector
+</title>
+
+<link rel="stylesheet"
+href="/static/css/style.css">
+
+</head>
+
+
+<body>
+
+
+<h1>
+AI Fake News & Deepfake Detector
+</h1>
+
+
+
+<!-- NEWS -->
+
+
+<form method="POST">
+
+
+<h2>Fake News Detection</h2>
+
+
+<textarea
+name="news"
+rows="8"
+placeholder="Enter news">
+</textarea>
+
+
+<br>
+
+
+<button
+type="submit"
+name="news_button">
+
+Analyze News
+
+</button>
+
+
+</form>
+
+
+
+{% if news_result %}
+
+<h2>
+Result: {{news_result}}
+</h2>
+
+
+<h3>Why?</h3>
+
+
+<ul>
+
+{% for i in reasons %}
+
+<li>{{i}}</li>
+
+{% endfor %}
+
+</ul>
+
+
+<h3>
+References
+</h3>
+
+
+{% for r in references %}
+
+<a href="{{r}}">
+{{r}}
+</a>
+
+<br>
+
+
+{% endfor %}
+
+
+{% endif %}
+
+
+
+
+<hr>
+
+
+
+<!-- IMAGE -->
+
+
+<form
+method="POST"
+enctype="multipart/form-data">
+
+
+<h2>
+Deepfake Image Detection
+</h2>
+
+
+<input
+type="file"
+name="image">
+
+
+<br><br>
+
+
+<button
+type="submit"
+name="image_button">
+
+Analyze Image
+
+</button>
+
+
+</form>
+
+
+
+
+{% if image_result %}
+
+
+<h2>
+
+Result: {{image_result}}
+
+</h2>
+
+
+{% endif %}
+
+
+
+</body>
+
+</html>
